@@ -2,8 +2,11 @@
 
 Aplikasi Flutter untuk mengakses kamera perangkat, mengambil foto, dan menampilkan preview hasil foto.
 
----
+<img width="576" height="1280" alt="WhatsApp Image 2026-04-18 at 22 47 48" src="https://github.com/user-attachments/assets/c795531c-fb05-404b-ab3c-9e331059bfea" />
+<img width="576" height="1280" alt="WhatsApp Image 2026-04-18 at 22 47 48--" src="https://github.com/user-attachments/assets/086c822d-7a54-478b-afd9-43589f2f108e" />
 
+---
+   
 ## 👤 Identitas Mahasiswa
 
 | Field | Keterangan |
